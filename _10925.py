@@ -4,10 +4,21 @@
 word_list = [] 
 
 def count(sentence):
+
     splitted = sentence.split()
+
+
     for word in splitted:
         word_list.append(word)
         print(word)
+    """
+    unique_list = set(word_list)
+    print(unique_list)
+
+    for word in word_list:
+        print(word_list[word])
+    """    
+
 
 count('the cat and the dog')
 print('\n\n')
@@ -20,3 +31,7 @@ print('\n\n')
 num_list = [10, 5, 20, 8, 15]
 num_list.remove(max(num_list))
 print(max(num_list))
+
+print('\n\n')
+my_list = ['David' ,'Jonathan']
+print(my_list['David'])
